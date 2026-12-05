@@ -54,7 +54,7 @@ The analysis revealed the following relationships between variables :
 6. General Note /
 The findings of this project represent statistical observations based on the available dataset. They show associations between variables but do not prove cause-and-effect relationships .
 
-##Conclusion
+## Conclusion
 In conclusion, the analysis showed a clear difference in survival rates by gender among Titanic passengers. Female passengers had a much higher survival rate (74%) compared to male passengers (19%). These findings indicate that survival rates differed by gender, answering the research question. However, gender was not necessarily the only factor influencing survival rates, as other factors, such as passenger age and class, may have also played a role.
 
 
