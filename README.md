@@ -37,15 +37,13 @@ Matplotlib: for creating graphs.
 3. Recommendation /
  Future analysis : Future studies could use additional passenger data and different statistical methods to gain deeper insights into the factors associated with survival rates .
 
-4. Patterns /
- The analysis revealed several patterns in Titanic passenger survival :
+4. Patterns / The analysis revealed several patterns in Titanic passenger survival :
  - Gender : Female passengers had higher survival rates than male passengers.
  - Passenger Class : Survival rates decreased from first class to third class.
  - Age : Survivors had a slightly lower average age (28 years) than non-survivors (30 years).
  - Age Distribution : Most passengers were between approximately 20 and 40 years old.
 
-5.Relationships /
- The analysis revealed the following relationships between variables :
+5.Relationships / The analysis revealed the following relationships between variables :
  - Gender and Survival : Gender was associated with survival outcomes, with a clear difference in survival rates between male and female passengers.
  - Passenger Class and Survival : Passenger class showed an association with survival, as survival rates varied across the three passenger classes.
  - Age and Survival : A slight difference in average age was observed between survivors and non-survivors .
