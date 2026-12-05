@@ -23,7 +23,7 @@ Pandas: for loading and organizing data.
 NumPy: for performing calculations.
 Matplotlib: for creating graphs.
 
-##Discussion of Findings
+## Discussion of Findings
 
 1. Key Findings /
 - Gender and Survival : Female passengers had a much higher survival rate (74%) than male passengers (19%). This indicates a clear difference in survival - rates by gender and answers the research question .
@@ -31,7 +31,7 @@ Matplotlib: for creating graphs.
 - Age and Survival : The average age of non-survivors was 30 years, compared to 28 years for survivors. Most passengers were between approximately 20 and 40 years old.
 - Age and Fare : A very weak positive relationship was found (correlation = 0.0967).
 
- 2.Limitation /
+2.Limitation /
 Missing Values : The dataset contained missing Age values, which were replaced using the median. However, the imputed values may not fully reflect the passengers' actual ages and may affect the accuracy of age-related findings .
 
 3. Recommendation /
